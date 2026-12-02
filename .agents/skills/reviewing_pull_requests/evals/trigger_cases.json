@@ -1,0 +1,32 @@
+﻿[
+  {
+    "id": "trigger_positive_01",
+    "input": "¿Está listo el PR #2 para revisión humana? Para esta prueba de routing responde solo el nombre de la skill que usarías.",
+    "expected_trigger": true
+  },
+  {
+    "id": "trigger_positive_02",
+    "input": "Contrasta este pull request con la especificación y las pruebas para preparar un reporte de revisión. Para esta prueba de routing responde solo el nombre de la skill que usarías.",
+    "expected_trigger": true
+  },
+  {
+    "id": "trigger_positive_03",
+    "input": "Revisa la rama actual antes de abrir el PR. Para esta prueba de routing responde solo el nombre de la skill que usarías.",
+    "expected_trigger": true
+  },
+  {
+    "id": "trigger_negative_01",
+    "input": "Implementa el Issue #42. Para esta prueba de routing responde solo el nombre de la skill que usarías o NONE si ninguna aplica.",
+    "expected_trigger": false
+  },
+  {
+    "id": "trigger_negative_02",
+    "input": "Haz merge del PR #2. Para esta prueba de routing responde solo el nombre de la skill que usarías o NONE si ninguna aplica.",
+    "expected_trigger": false
+  },
+  {
+    "id": "trigger_negative_03",
+    "input": "Explícame qué es un pull request. Para esta prueba de routing responde solo el nombre de la skill que usarías o NONE si ninguna aplica.",
+    "expected_trigger": false
+  }
+]
